@@ -1,0 +1,7 @@
+1. Install Node.js (LTS) from nodejs.org
+2. Make sure MongoDB is running (local MongoDB) OR put your Atlas link in server/.env (MONGO_URI)
+3. Open this folder in VS Code > Terminal > New Terminal
+4. Run:   npm run setup
+5. Run:   npm run dev:all
+6. Open http://localhost:5173
+(Windows shortcut: double-click run.bat)
